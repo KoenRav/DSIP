@@ -1,0 +1,18 @@
+77 6F 72 6C 64
+0x00001840
+0x0000000A
+0x00000036
+
+The file could not be run by my pc.
+
+When i try to to change the file content of hello_world.txt and try to save it, it wants me to create a new file.
+
+7.1 I have 1 disk on my pc
+7.2 Disk model: NVMe WDC PC SN530 SDBPNPZ-1T00-1002
+    Capacity: 952 GB
+    Read: 2400 MB/s
+    Write: 1950 MB/s
+7.3 EFI-systempartition, 260 MB, has bootloaders, drivers and other files that help with starting up the pc. 
+    Default data partition, 952,43 MB, this is where everything is stored.
+    Recovery partition, 1000 MB, stores the Windows Recovery Environment which is needed to factory reset your pc.
+    Recovery partition, 200 MB, does the same as the other one.

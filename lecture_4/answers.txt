@@ -1,0 +1,13 @@
+5. 190 drivers are active.
+
+   Wifi:
+   C:\WINDOWS\system32\DRIVERS\Netwfw10.dat
+   C:\WINDOWS\system32\DRIVERS\Netwfw10.sys
+   C:\WINDOWS\system32\IntelHVRouter10.dll
+
+   Network:
+   "C:\Windows\System32\DriverStore\FileRepository   \networkprivacypolicy.inf_amd64_e73c465ec80e3c65"
+
+6.1 My browser is using 1558 MB of RAM and it uses 0.4% of my CPU
+
+6.2 "C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"
